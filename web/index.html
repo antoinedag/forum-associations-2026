@@ -6,6 +6,7 @@
   <meta name="description" content="Programme, stands et contact du Forum 2026 de la Fédération des associations.">
   <title>Forum 2026 · Fédération des associations</title>
   <link rel="stylesheet" href="forum.css">
+  <script type="module" src="programme.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -43,7 +44,34 @@
       <div><span class="strip-icon" aria-hidden="true">◎</span><p><strong>Maison des associations</strong><small>Paris · lieu de démonstration</small></p></div>
       <div><span class="strip-icon" aria-hidden="true">◇</span><p><strong>Entrée libre</strong><small>Sans inscription</small></p></div>
     </aside>
-    <div class="sections" id="sections"></div>
+    <div class="sections" id="sections">
+      <section id="programme" class="section wrap" aria-labelledby="titre-programme">
+        <h2 id="titre-programme">Le programme</h2>
+        <p class="section-lead">Ateliers, rencontres et temps forts du mercredi 16 décembre.</p>
+        <div class="filters" id="filtres-programme" role="group" aria-label="Filtrer le programme" hidden>
+          <button type="button" data-period="all" aria-pressed="true">Toute la journée</button>
+          <button type="button" data-period="morning" aria-pressed="false">Matin</button>
+          <button type="button" data-period="afternoon" aria-pressed="false">Après-midi</button>
+        </div>
+        <ol class="schedule">
+          <li data-period="morning">
+            <time datetime="2026-12-16T10:00+01:00">10 h 00</time><div><h3>Ouverture du forum</h3><p>Accueil des visiteurs et lancement par la Fédération.</p></div><span class="place">Hall principal</span>
+          </li>
+          <li data-period="morning">
+            <time datetime="2026-12-16T11:00+01:00">11 h 00</time><div><h3>Premiers pas dans le bénévolat</h3><p>Des bénévoles partagent leur expérience et répondent à vos questions.</p></div><span class="place">Salle A</span>
+          </li>
+          <li data-period="afternoon">
+            <time datetime="2026-12-16T14:00+01:00">14 h 00</time><div><h3>Atelier réparation solidaire</h3><p>Découvrez comment prolonger la vie des objets du quotidien.</p></div><span class="place">Salle B</span>
+          </li>
+          <li data-period="afternoon">
+            <time datetime="2026-12-16T15:30+01:00">15 h 30</time><div><h3>Rencontre des associations de quartier</h3><p>Échangez avec les équipes qui organisent des activités près de chez vous.</p></div><span class="place">Salle A</span>
+          </li>
+          <li data-period="afternoon">
+            <time datetime="2026-12-16T17:30+01:00">17 h 30</time><div><h3>Clôture et prochains rendez-vous</h3><p>Retour sur la journée et présentation des prochaines rencontres.</p></div><span class="place">Hall principal</span>
+          </li>
+        </ol>
+      </section>
+    </div>
   </main>
   <footer class="foot">
     <div class="wrap foot-inner"><p><strong>Fédération des associations</strong><br><span>Forum 2026 · Démonstration avec données fictives</span></p><a href="#accueil">Retour en haut</a></div>
