@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="forum.css">
   <script type="module" src="programme.js"></script>
   <script type="module" src="stands.js"></script>
+  <script type="module" src="contact.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -96,6 +97,37 @@
             <li class="stand" data-theme="solidarite"><span class="stand-number">A06</span><p class="stand-category">Solidarité</p><h3>Passerelle Numérique</h3><p>Ateliers d’initiation aux outils numériques et aide aux démarches en ligne.</p></li>
           </ul>
         </div>
+      </section>
+      <section id="contact" class="section wrap contact" aria-labelledby="titre-contact">
+        <div>
+          <h2 id="titre-contact">Contact</h2>
+          <p class="section-lead">Une question sur le programme, un stand ou votre visite ? Écrivez à l’équipe du forum.</p>
+        </div>
+        <form id="formulaire-contact" action="/api/contact" method="post" hidden>
+          <p class="form-note" id="contact-note">Tous les champs sont obligatoires. Pour cette démonstration, utilisez des coordonnées fictives.</p>
+          <div class="form-row">
+            <div class="form-field"><label for="nom">Nom</label><input id="nom" name="name" autocomplete="name" maxlength="80" required></div>
+            <div class="form-field"><label for="courriel">Adresse e-mail</label><input id="courriel" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+          </div>
+          <div class="form-field">
+            <label for="sujet">Sujet</label>
+            <select id="sujet" name="topic" required>
+              <option value="">Choisir un sujet</option>
+              <option value="programme">Programme</option>
+              <option value="stand">Stands</option>
+              <option value="visite">Préparer ma visite</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" minlength="10" maxlength="2000" aria-describedby="message-aide" required></textarea>
+            <small id="message-aide">De 10 à 2 000 caractères.</small>
+          </div>
+          <button type="submit" class="button primary">Envoyer le message</button>
+          <p id="statut-contact" class="form-status" role="status" aria-atomic="true"></p>
+        </form>
+        <noscript><p>Activez JavaScript pour utiliser le formulaire de contact.</p></noscript>
       </section>
     </div>
   </main>
