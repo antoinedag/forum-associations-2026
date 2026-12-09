@@ -1,8 +1,13 @@
 const form = document.querySelector('#formulaire-contact');
 const button = form.querySelector('button');
 const status = document.querySelector('#statut-contact');
+const accessibilityLink = document.querySelector('[data-contact-topic]');
 
 form.hidden = false;
+accessibilityLink.addEventListener('click', () => {
+  form.elements.topic.value = accessibilityLink.dataset.contactTopic;
+});
+
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
   if (button.disabled) return;

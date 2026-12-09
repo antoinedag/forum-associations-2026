@@ -64,9 +64,10 @@ test('rejette une autre origine, un format non pris en charge et un corps trop g
 });
 
 test('enregistre deux messages simultanés et ne rend pas les dossiers privés publics', async () => {
-  const responses = await Promise.all([submit(JSON.stringify(fixture)), submit(JSON.stringify(fixture))]);
+  const submissions = [fixture, { ...fixture, topic: 'accessibilite' }];
+  const responses = await Promise.all(submissions.map((entry) => submit(JSON.stringify(entry))));
   const references = [];
-  for (const response of responses) {
+  for (const [index, response] of responses.entries()) {
     assert.equal(response.status, 201);
     const { reference } = await response.json();
     const file = `${reference}.json`;
@@ -74,6 +75,7 @@ test('enregistre deux messages simultanés et ne rend pas les dossiers privés p
     assert.equal(recorded.reference, reference);
     assert.equal(recorded.name, 'Cam Test');
     assert.equal(recorded.message, fixture.message);
+    assert.equal(recorded.topic, submissions[index].topic);
     assert.equal((await fetch(`${base}/var/messages/${file}`)).status, 404);
     references.push(reference);
   }

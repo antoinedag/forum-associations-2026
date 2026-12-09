@@ -82,6 +82,12 @@ h2 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.0
 .stand-category { margin: 14px 0 0; color: var(--green); font-size: .875rem; font-weight: 750; }
 .stand h3 { margin: 2px 0 4px; font-size: 1.2rem; }
 .stand h3 + p { color: var(--muted); margin: 0; }
+.practical { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 30px; border: 1px solid #d5e0d9; border-radius: 8px; background: #eaf1ec; padding: clamp(18px, 4vw, 42px); }
+.practical h2, .practical dt { color: var(--green); }
+.practical dl { margin: 0; }
+.practical dl div + div { border-top: 1px solid #c8d6ca; padding-top: 10px; margin-top: 10px; }
+.practical dt { font-weight: 750; }
+.practical dd { margin: 2px 0 0; }
 .contact { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 42px; }
 .contact form { border: 1px solid var(--line); padding: clamp(16px, 3vw, 28px); border-radius: 8px; background: #fffdf9; }
 .form-note, .form-field small { color: var(--muted); }
@@ -107,8 +113,8 @@ h2 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.0
   .wrap { width: calc(100% - 36px); }
   .hero { grid-template-columns: 1fr; padding-block: 36px 22px; }
   .hero-image img { aspect-ratio: 1.52; }
-  .top-inner { min-height: 68px; gap: 10px; }
-  .top nav { font-size: .875rem; gap: 11px; }
+  .top-inner { min-height: 68px; gap: 12px; align-items: flex-start; flex-direction: column; padding-block: 11px; }
+  .top nav { font-size: .875rem; gap: 9px 16px; flex-wrap: wrap; }
   .brand { font-size: .875rem; gap: 7px; }
   .brand-mark { width: 24px; height: 24px; }
   .top-contact { border: 0; padding: 0; }
@@ -119,12 +125,11 @@ h2 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.0
   .section { padding-block: 36px; }
   .schedule li { grid-template-columns: 68px minmax(0, 1fr); gap: 7px 10px; }
   .schedule .place { grid-column: 2; justify-self: start; }
-  .stands-grid, .stand-filters, .contact, .form-row { grid-template-columns: 1fr; }
+  .stands-grid, .stand-filters, .contact, .form-row, .practical { grid-template-columns: 1fr; }
   .contact, .form-row { gap: 0; }
   .foot-inner { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 355px) {
-  .top-inner { align-items: flex-start; flex-direction: column; padding-block: 10px; }
   h1 { font-size: 2.8rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
