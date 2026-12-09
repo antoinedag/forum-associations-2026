@@ -11,6 +11,7 @@
   --body: 'Segoe UI', system-ui, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--body); }
 a { color: inherit; }
@@ -60,6 +61,16 @@ h1 span { color: var(--rust); }
 .section:first-child { padding-top: 0; }
 h2 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.05em; margin: 0; }
 .section-lead { color: var(--muted); margin: 10px 0 25px; max-width: 63ch; }
+.filters { margin-bottom: 20px; }
+.filters button { min-height: 42px; padding: 6px 15px; border: 1px solid #d7c8b9; border-radius: 30px; background: transparent; color: var(--ink); cursor: pointer; font-weight: 650; }
+.filters button:hover { background: var(--blush); }
+.filters button[aria-pressed="true"] { border-color: var(--green); background: var(--green); color: #fff; }
+.schedule { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.schedule li { display: grid; grid-template-columns: 102px 1fr max-content; align-items: start; gap: 16px; padding-block: 18px; border-bottom: 1px solid var(--line); }
+.schedule time { color: var(--rust); font-weight: 750; font-variant-numeric: tabular-nums; }
+.schedule h3 { margin: 0 0 2px; font-size: 1.125rem; line-height: 1.4; }
+.schedule p { color: var(--muted); margin: 0; }
+.place { background: #f0eadf; color: #554c40; padding: 3px 8px; border-radius: 4px; font-size: .875rem; }
 .foot { margin-top: 50px; border-top: 1px solid var(--line); padding-block: 22px; }
 .foot p { margin: 0; }
 .foot p span { color: var(--muted); font-size: .875rem; }
@@ -83,6 +94,8 @@ h2 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.0
   .event-strip > div + div { border-left: 0; }
   .sections { margin-top: 40px; }
   .section { padding-block: 36px; }
+  .schedule li { grid-template-columns: 68px minmax(0, 1fr); gap: 7px 10px; }
+  .schedule .place { grid-column: 2; justify-self: start; }
   .foot-inner { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 355px) {
