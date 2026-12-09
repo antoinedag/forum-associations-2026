@@ -7,6 +7,7 @@
   <title>Forum 2026 · Fédération des associations</title>
   <link rel="stylesheet" href="forum.css">
   <script type="module" src="programme.js"></script>
+  <script type="module" src="stands.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -70,6 +71,31 @@
             <time datetime="2026-12-16T17:30+01:00">17 h 30</time><div><h3>Clôture et prochains rendez-vous</h3><p>Retour sur la journée et présentation des prochaines rencontres.</p></div><span class="place">Hall principal</span>
           </li>
         </ol>
+      </section>
+      <section id="stands" class="section stands-section" aria-labelledby="titre-stands">
+        <div class="wrap">
+          <h2 id="titre-stands">Les stands</h2>
+          <p class="section-lead">Repérez les associations à rencontrer dans le hall principal.</p>
+          <div class="stand-filters" id="filtres-stands" hidden>
+            <label>Rechercher un stand <input id="recherche-stand" type="search" placeholder="Nom, activité, numéro…"></label>
+            <label>Thème <select id="theme-stand">
+              <option value="all">Tous les thèmes</option>
+              <option value="culture">Culture</option>
+              <option value="ecologie">Écologie</option>
+              <option value="solidarite">Solidarité</option>
+              <option value="sport">Sport</option>
+            </select></label>
+          </div>
+          <p class="results" id="resultats-stands" role="status" hidden></p>
+          <ul class="stands-grid">
+            <li class="stand" data-theme="solidarite"><span class="stand-number">A01</span><p class="stand-category">Solidarité</p><h3>Les Voisins Solidaires</h3><p>Entraide de quartier et accompagnement des personnes isolées.</p></li>
+            <li class="stand" data-theme="ecologie"><span class="stand-number">A02</span><p class="stand-category">Écologie</p><h3>L’Atelier Seconde Vie</h3><p>Réparation participative et partage de savoir-faire.</p></li>
+            <li class="stand" data-theme="culture"><span class="stand-number">A03</span><p class="stand-category">Culture</p><h3>Fenêtres sur Scène</h3><p>Théâtre amateur et ateliers d’expression pour tous les âges.</p></li>
+            <li class="stand" data-theme="sport"><span class="stand-number">A04</span><p class="stand-category">Sport</p><h3>Terrain Commun</h3><p>Activités sportives de quartier et séances d’initiation.</p></li>
+            <li class="stand" data-theme="ecologie"><span class="stand-number">A05</span><p class="stand-category">Écologie</p><h3>Les Jardins du Passage</h3><p>Jardins partagés, compostage et ateliers de jardinage en ville.</p></li>
+            <li class="stand" data-theme="solidarite"><span class="stand-number">A06</span><p class="stand-category">Solidarité</p><h3>Passerelle Numérique</h3><p>Ateliers d’initiation aux outils numériques et aide aux démarches en ligne.</p></li>
+          </ul>
+        </div>
       </section>
     </div>
   </main>

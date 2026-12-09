@@ -71,6 +71,17 @@ h2 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.0
 .schedule h3 { margin: 0 0 2px; font-size: 1.125rem; line-height: 1.4; }
 .schedule p { color: var(--muted); margin: 0; }
 .place { background: #f0eadf; color: #554c40; padding: 3px 8px; border-radius: 4px; font-size: .875rem; }
+.stands-section { background: #f3efe6; }
+.stand-filters { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 220px); gap: 14px; }
+.stand-filters label, .form-field label { display: grid; gap: 5px; font-weight: 650; }
+.stand-filters input, .stand-filters select, .form-field :is(input, textarea, select) { width: 100%; min-height: 46px; background: #fffdf9; color: var(--ink); border: 1px solid #c0b3a5; border-radius: 5px; padding: 8px 11px; }
+.results { color: var(--muted); margin: 13px 0; font-size: .9375rem; }
+.stands-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.stand { padding: 19px; border: 1px solid #e1d8cc; border-radius: 7px; background: var(--paper); }
+.stand-number { display: inline-block; color: var(--rust); background: var(--blush); border-radius: 4px; padding: 2px 8px; font-weight: 750; }
+.stand-category { margin: 14px 0 0; color: var(--green); font-size: .875rem; font-weight: 750; }
+.stand h3 { margin: 2px 0 4px; font-size: 1.2rem; }
+.stand h3 + p { color: var(--muted); margin: 0; }
 .foot { margin-top: 50px; border-top: 1px solid var(--line); padding-block: 22px; }
 .foot p { margin: 0; }
 .foot p span { color: var(--muted); font-size: .875rem; }
@@ -79,6 +90,7 @@ h2 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.0
   .wrap { width: calc(100% - 56px); }
   .hero { grid-template-columns: 1.06fr 1fr; gap: 24px; }
   .hero-image img { aspect-ratio: 1.02; }
+  .stands-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
   .wrap { width: calc(100% - 36px); }
@@ -96,6 +108,7 @@ h2 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.0
   .section { padding-block: 36px; }
   .schedule li { grid-template-columns: 68px minmax(0, 1fr); gap: 7px 10px; }
   .schedule .place { grid-column: 2; justify-self: start; }
+  .stands-grid, .stand-filters { grid-template-columns: 1fr; }
   .foot-inner { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 355px) {
