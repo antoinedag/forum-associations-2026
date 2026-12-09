@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprint Forum 2026 · Espace projet</title>
+  <link rel="stylesheet" href="/forum.css">
+  <link rel="stylesheet" href="/equipe/espace.css">
+  <script type="module" src="/equipe/espace.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        Forum 2026
+      </a>
+      <nav aria-label="Navigation de l’espace projet">
+        <a href="#kanban">Kanban</a>
+        <a href="#documentation">Documentation</a>
+        <a href="/">Site du forum</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap project" id="contenu">
+    <header class="project-intro">
+      <p class="eyebrow"><span></span> Du 9 au 16 décembre 2026</p>
+      <h1>Sprint Forum<span>.</span></h1>
+      <p class="intro">Le suivi des stories, les décisions et la recette du Forum des associations.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="https://github.com/users/antoinedag/projects/2/views/1">Ouvrir le Kanban GitHub</a>
+        <a class="button secondary" href="https://github.com/antoinedag/forum-associations-2026/pulls?q=is%3Apr">Voir les pull requests</a>
+        <a class="button secondary" href="https://app.slack.com/client/T0CQGMDHRRV/C0CR1Q6DJ7N">Ouvrir Slack</a>
+      </div>
+    </header>
+    <section class="section" id="kanban" aria-labelledby="titre-kanban">
+      <h2 id="titre-kanban">Tableau du sprint</h2>
+      <p class="section-lead" id="sprint-progress">Chargement des stories…</p>
+      <div class="kanban" id="colonnes"></div>
+    </section>
+    <section class="section" id="documentation" aria-labelledby="titre-docs">
+      <h2 id="titre-docs">Documentation</h2>
+      <nav class="doc-links" aria-label="Pages de documentation">
+        <a href="#planning">Planning et Definition of Done</a>
+        <a href="#decision">Décision</a>
+        <a href="#recette">Recette</a>
+        <a href="#retrospective">Rétrospective</a>
+      </nav>
+      <div id="pages"></div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot-inner"><p><strong>Forum 2026</strong><br><span>Espace de projet · Étude de cas</span></p><a href="#contenu">Retour en haut</a></div>
+  </footer>
+</body>
+</html>
