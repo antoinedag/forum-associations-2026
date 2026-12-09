@@ -13,7 +13,7 @@ const app = createForumApp({
   async readAsset(pathname) {
     if (!Object.hasOwn(assets, pathname)) return null;
     const [file, type] = assets[pathname];
-    return { type, content: await readFile(new URL(`./web/${file}`, import.meta.url)) };
+    return { type, content: await readFile(new URL(file, import.meta.url)) };
   },
   async saveMessage(message) {
     await mkdir(directory, { recursive: true, mode: 0o700 });

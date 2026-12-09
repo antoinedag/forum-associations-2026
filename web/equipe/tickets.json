@@ -1,0 +1,107 @@
+[
+  {
+    "id": "FOR-01",
+    "title": "Comprendre le forum dès l’accueil",
+    "points": 2,
+    "status": "Terminé",
+    "priority": "Essentiel",
+    "branch": "story/FOR-01-accueil",
+    "story": "En tant que visiteur, je veux identifier le forum et accéder rapidement à ses rubriques afin de préparer ma venue.",
+    "criteria": [
+      "Le nom du forum et la date sont visibles dès l’accueil.",
+      "Les horaires, le lieu indicatif et les conditions d’entrée sont affichés.",
+      "Les liens principaux fonctionnent sur ordinateur et mobile."
+    ],
+    "issue": 1
+  },
+  {
+    "id": "FOR-02",
+    "title": "Consulter le programme",
+    "points": 3,
+    "status": "Terminé",
+    "priority": "Essentiel",
+    "branch": "story/FOR-02-programme",
+    "story": "En tant que visiteur, je veux consulter les temps forts dans l’ordre afin de choisir les moments qui m’intéressent.",
+    "criteria": [
+      "Chaque activité affiche son heure, son titre et sa salle.",
+      "Les activités sont ordonnées de 10 h à 17 h 30.",
+      "Les filtres Matin et Après-midi actualisent la liste et Toute la journée restaure les cinq activités."
+    ],
+    "issue": 2
+  },
+  {
+    "id": "FOR-03",
+    "title": "Trouver un stand",
+    "points": 3,
+    "status": "Terminé",
+    "priority": "Essentiel",
+    "branch": "story/FOR-03-stands",
+    "story": "En tant que visiteur, je veux chercher une association par nom, numéro ou thème afin de repérer son stand dans le hall.",
+    "criteria": [
+      "Chaque stand comporte un numéro, un nom, un thème et une description.",
+      "La recherche accepte les mots avec ou sans accents et se combine avec le filtre par thème.",
+      "Un message est affiché quand aucun stand ne correspond."
+    ],
+    "issue": 3
+  },
+  {
+    "id": "FOR-04",
+    "title": "Envoyer une question à l’équipe",
+    "points": 5,
+    "status": "Terminé",
+    "priority": "Essentiel",
+    "branch": "story/FOR-04-contact",
+    "story": "En tant que visiteur, je veux envoyer une question avec mon adresse e-mail afin que l’équipe puisse me répondre.",
+    "criteria": [
+      "Le formulaire collecte le nom, l’e-mail, le sujet et un message de 10 à 2 000 caractères.",
+      "Le serveur refuse les données invalides et renvoie une référence après enregistrement.",
+      "Une erreur réseau conserve la saisie et le stockage reste hors de l’espace public."
+    ],
+    "issue": 4
+  },
+  {
+    "id": "FOR-05",
+    "title": "Démontrer et transmettre l’incrément",
+    "points": 3,
+    "status": "Terminé",
+    "priority": "Essentiel",
+    "branch": "story/FOR-05-livraison",
+    "story": "En tant qu’organisateur, je veux retrouver le suivi, les décisions et les instructions de lancement afin de présenter et reprendre le projet.",
+    "criteria": [
+      "Le dépôt contient les instructions d’exécution et de test.",
+      "Le sprint comporte sept stories estimées avec critères d’acceptation et Definition of Done.",
+      "L’espace de documentation contient le planning, la décision sur l’imprévu, le scénario de démonstration et la rétrospective."
+    ],
+    "issue": 5
+  },
+  {
+    "id": "FOR-06",
+    "title": "Informer sur l’accessibilité de la visite",
+    "points": 3,
+    "status": "Terminé",
+    "priority": "Urgent",
+    "branch": "story/FOR-06-accessibilite",
+    "story": "En tant que visiteur ayant besoin d’un accès adapté, je veux repérer les informations d’accessibilité et contacter la Fédération afin d’organiser ma visite.",
+    "criteria": [
+      "La rubrique Infos pratiques est accessible depuis le menu.",
+      "L’accès de plain-pied et le point d’accueil sont expliqués dans le scénario de démonstration.",
+      "Le lien dédié ouvre le formulaire avec le sujet Accessibilité sélectionné et ce sujet est accepté par le serveur."
+    ],
+    "issue": 6
+  },
+  {
+    "id": "FOR-07",
+    "title": "S’orienter sur un plan interactif",
+    "points": 5,
+    "status": "À faire",
+    "priority": "Reporté hors sprint",
+    "branch": null,
+    "story": "En tant que visiteur, je veux situer les stands sur un plan afin de préparer mon itinéraire.",
+    "criteria": [
+      "Le plan validé associe chaque stand à son emplacement réel.",
+      "Une alternative textuelle permet de retrouver ces emplacements au clavier.",
+      "Le parcours accessible est confirmé par le lieu avant publication."
+    ],
+    "issue": 7
+  }
+]

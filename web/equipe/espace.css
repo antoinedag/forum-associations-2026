@@ -1,0 +1,22 @@
+.project-intro { padding-block: 62px 38px; border-bottom: 1px solid var(--line); }
+.project-intro .intro { max-width: 62ch; }
+.project h1 { font-size: clamp(3rem, 8vw, 6rem); }
+.project h2 { font-size: clamp(2rem, 4vw, 3.2rem); }
+.kanban { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.column { background: #f0eadf; padding: 14px; border-radius: 7px; min-width: 0; align-self: stretch; }
+.column h3 { margin: 0 0 12px; font-size: 1rem; }
+.column h3 span { margin-left: 6px; color: var(--muted); font-weight: 500; }
+.ticket { border: 1px solid var(--line); background: var(--paper); border-radius: 5px; padding: 11px; margin-bottom: 8px; overflow-wrap: anywhere; }
+.ticket summary { cursor: pointer; font-weight: 700; line-height: 1.4; }
+.ticket p, .ticket ul { font-size: .9375rem; }
+.ticket .meta { color: var(--rust); font-size: .875rem; font-weight: 700; margin: 6px 0 0; }
+.ticket ul { padding-left: 20px; }
+.ticket a, .doc-links a { color: var(--green); text-underline-offset: 3px; }
+.empty-column { color: var(--muted); margin: 0; font-size: .875rem; }
+.doc-links { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-block: 14px 22px; }
+.doc { padding: clamp(18px, 3vw, 30px); border: 1px solid var(--line); border-radius: 8px; margin-bottom: 12px; max-width: 86ch; background: #fffdf9; }
+.doc h3 { margin: 0 0 13px; font-family: var(--display); font-size: 1.75rem; line-height: 1.15; }
+.doc h4 { margin: 18px 0 5px; color: var(--green); }
+.doc p, .doc ul { margin-block: 4px 12px; }
+@media (max-width: 900px) { .kanban { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .kanban { grid-template-columns: 1fr; } }
